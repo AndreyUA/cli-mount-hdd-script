@@ -1,0 +1,13 @@
+{
+  "name": "cli-disc-mounter",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "install-bun": "curl -fsSL https://bun.com/install | bash",
+    "build": "bun build ./index.js --compile --outfile mount-hdd"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
