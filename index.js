@@ -30,7 +30,7 @@ async function runCommands(commands) {
 }
 
 async function main() {
-  const commands = ["usbmount"];
+  const commands = ["/usr/local/bin/usb-connect.sh"];
 
   await runCommands(commands);
   console.log("All commands completed!");
